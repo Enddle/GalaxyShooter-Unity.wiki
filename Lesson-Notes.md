@@ -964,6 +964,11 @@ else if(_hitCount == 2)
         *	Update the collaboration
         *	Restart unity
     *	This makes a new folder called Post Processing
+
+* If you get a compilation error on MinDrawer.cs after downloading and importing the post-processing effects, double-click on the error, and add the following code on line 3:
+
+    *	`using MinAttribute = UnityEngine.PostProcessing.MinAttribute; // added`
+
 *	Create a profile for post effects
     *	Unity, your game, make a new folder called PostEffects
     *	Right-click the Post Processing folder, choose new, post-processing profile, and name it Space_Profile
